@@ -1,0 +1,11 @@
+queue,precision,recall,f1,support
+Billing and Payments,0.8452,0.8452,0.8452,239
+Customer Service,0.6154,0.663,0.6383,362
+General Inquiry,0.8571,0.5294,0.6545,34
+Human Resources,0.7692,0.5882,0.6667,51
+IT Support,0.6618,0.6186,0.6394,291
+Product Support,0.6498,0.6399,0.6448,461
+Returns and Exchanges,0.7404,0.626,0.6784,123
+Sales and Pre-Sales,0.6066,0.4744,0.5324,78
+Service Outages and Maintenance,0.7667,0.697,0.7302,99
+Technical Support,0.6906,0.7567,0.7221,711

@@ -1,0 +1,21 @@
+run,slice,tickets,share_pct,accuracy,macro_f1
+LogReg_balanced__uni_bi__C30,all,2450,100.0,0.6812,0.7014
+LogReg_balanced__uni_bi__C30,realistic (<0.50),1064,43.4,0.4455,0.3804
+LogReg_balanced__uni_bi__C30,0.50-0.70,645,26.3,0.7628,0.7672
+LogReg_balanced__uni_bi__C30,0.70-0.90,741,30.2,0.9487,0.9652
+LinearSVC__uni_bi__C3.0,all,2450,100.0,0.6922,0.7129
+LinearSVC__uni_bi__C3.0,realistic (<0.50),1064,43.4,0.4455,0.384
+LinearSVC__uni_bi__C3.0,0.50-0.70,645,26.3,0.786,0.7912
+LinearSVC__uni_bi__C3.0,0.70-0.90,741,30.2,0.9649,0.9772
+LogReg_balanced__uni_bi__C300,all,2450,100.0,0.6878,0.7045
+LogReg_balanced__uni_bi__C300,realistic (<0.50),1064,43.4,0.4408,0.3813
+LogReg_balanced__uni_bi__C300,0.50-0.70,645,26.3,0.7814,0.7613
+LogReg_balanced__uni_bi__C300,0.70-0.90,741,30.2,0.9609,0.9727
+LogReg__uni_bi__C100,all,2450,100.0,0.6845,0.6836
+LogReg__uni_bi__C100,realistic (<0.50),1064,43.4,0.4539,0.3581
+LogReg__uni_bi__C100,0.50-0.70,645,26.3,0.755,0.7077
+LogReg__uni_bi__C100,0.70-0.90,741,30.2,0.9541,0.9588
+NaiveBayes__uni_bi__alpha0.001,all,2450,100.0,0.6424,0.6393
+NaiveBayes__uni_bi__alpha0.001,realistic (<0.50),1064,43.4,0.4352,0.3372
+NaiveBayes__uni_bi__alpha0.001,0.50-0.70,645,26.3,0.7008,0.6482
+NaiveBayes__uni_bi__alpha0.001,0.70-0.90,741,30.2,0.8893,0.9051

@@ -1,0 +1,11 @@
+queue,LogReg_balanced__uni_bi__C30,LinearSVC__uni_bi__C3.0,LogReg_balanced__uni_bi__C300,LogReg__uni_bi__C100,NaiveBayes__uni_bi__alpha0.001
+Billing and Payments,0.8578,0.8553,0.8603,0.869,0.8135
+Customer Service,0.6109,0.6289,0.625,0.6199,0.5722
+General Inquiry,0.7241,0.7241,0.7018,0.56,0.5714
+Human Resources,0.6818,0.7294,0.6744,0.6582,0.5753
+IT Support,0.637,0.6532,0.6458,0.6407,0.583
+Product Support,0.6309,0.6271,0.6339,0.6283,0.6016
+Returns and Exchanges,0.7489,0.7692,0.7424,0.7327,0.6566
+Sales and Pre-Sales,0.6522,0.6614,0.6667,0.6452,0.6202
+Service Outages and Maintenance,0.7835,0.7772,0.8,0.7826,0.7356
+Technical Support,0.6874,0.7035,0.6948,0.6996,0.6639

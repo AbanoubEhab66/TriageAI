@@ -1,0 +1,51 @@
+run,queue,precision,recall,f1,support
+LogReg_balanced__uni_bi__C30,Billing and Payments,0.8805,0.8361,0.8578,238
+LogReg_balanced__uni_bi__C30,Customer Service,0.5867,0.6371,0.6109,361
+LogReg_balanced__uni_bi__C30,General Inquiry,0.913,0.6,0.7241,35
+LogReg_balanced__uni_bi__C30,Human Resources,0.8333,0.5769,0.6818,52
+LogReg_balanced__uni_bi__C30,IT Support,0.637,0.637,0.637,292
+LogReg_balanced__uni_bi__C30,Product Support,0.6386,0.6234,0.6309,462
+LogReg_balanced__uni_bi__C30,Returns and Exchanges,0.8173,0.6911,0.7489,123
+LogReg_balanced__uni_bi__C30,Sales and Pre-Sales,0.7258,0.5921,0.6522,76
+LogReg_balanced__uni_bi__C30,Service Outages and Maintenance,0.8085,0.76,0.7835,100
+LogReg_balanced__uni_bi__C30,Technical Support,0.661,0.7159,0.6874,711
+LinearSVC__uni_bi__C3.0,Billing and Payments,0.88,0.8319,0.8553,238
+LinearSVC__uni_bi__C3.0,Customer Service,0.6132,0.6454,0.6289,361
+LinearSVC__uni_bi__C3.0,General Inquiry,0.913,0.6,0.7241,35
+LinearSVC__uni_bi__C3.0,Human Resources,0.9394,0.5962,0.7294,52
+LinearSVC__uni_bi__C3.0,IT Support,0.7036,0.6096,0.6532,292
+LinearSVC__uni_bi__C3.0,Product Support,0.6376,0.6169,0.6271,462
+LinearSVC__uni_bi__C3.0,Returns and Exchanges,0.8673,0.6911,0.7692,123
+LinearSVC__uni_bi__C3.0,Sales and Pre-Sales,0.8235,0.5526,0.6614,76
+LinearSVC__uni_bi__C3.0,Service Outages and Maintenance,0.8065,0.75,0.7772,100
+LinearSVC__uni_bi__C3.0,Technical Support,0.647,0.7707,0.7035,711
+LogReg_balanced__uni_bi__C300,Billing and Payments,0.8955,0.8277,0.8603,238
+LogReg_balanced__uni_bi__C300,Customer Service,0.601,0.651,0.625,361
+LogReg_balanced__uni_bi__C300,General Inquiry,0.9091,0.5714,0.7018,35
+LogReg_balanced__uni_bi__C300,Human Resources,0.8529,0.5577,0.6744,52
+LogReg_balanced__uni_bi__C300,IT Support,0.6549,0.637,0.6458,292
+LogReg_balanced__uni_bi__C300,Product Support,0.6402,0.6277,0.6339,462
+LogReg_balanced__uni_bi__C300,Returns and Exchanges,0.8019,0.6911,0.7424,123
+LogReg_balanced__uni_bi__C300,Sales and Pre-Sales,0.7231,0.6184,0.6667,76
+LogReg_balanced__uni_bi__C300,Service Outages and Maintenance,0.8211,0.78,0.8,100
+LogReg_balanced__uni_bi__C300,Technical Support,0.6641,0.7286,0.6948,711
+LogReg__uni_bi__C100,Billing and Payments,0.9045,0.8361,0.869,238
+LogReg__uni_bi__C100,Customer Service,0.6037,0.6371,0.6199,361
+LogReg__uni_bi__C100,General Inquiry,0.9333,0.4,0.56,35
+LogReg__uni_bi__C100,Human Resources,0.963,0.5,0.6582,52
+LogReg__uni_bi__C100,IT Support,0.6976,0.5925,0.6407,292
+LogReg__uni_bi__C100,Product Support,0.631,0.6255,0.6283,462
+LogReg__uni_bi__C100,Returns and Exchanges,0.9367,0.6016,0.7327,123
+LogReg__uni_bi__C100,Sales and Pre-Sales,0.8333,0.5263,0.6452,76
+LogReg__uni_bi__C100,Service Outages and Maintenance,0.8571,0.72,0.7826,100
+LogReg__uni_bi__C100,Technical Support,0.6292,0.7876,0.6996,711
+NaiveBayes__uni_bi__alpha0.001,Billing and Payments,0.8744,0.7605,0.8135,238
+NaiveBayes__uni_bi__alpha0.001,Customer Service,0.5308,0.6205,0.5722,361
+NaiveBayes__uni_bi__alpha0.001,General Inquiry,0.7619,0.4571,0.5714,35
+NaiveBayes__uni_bi__alpha0.001,Human Resources,1.0,0.4038,0.5753,52
+NaiveBayes__uni_bi__alpha0.001,IT Support,0.7129,0.4932,0.583,292
+NaiveBayes__uni_bi__alpha0.001,Product Support,0.6491,0.5606,0.6016,462
+NaiveBayes__uni_bi__alpha0.001,Returns and Exchanges,0.8667,0.5285,0.6566,123
+NaiveBayes__uni_bi__alpha0.001,Sales and Pre-Sales,0.7547,0.5263,0.6202,76
+NaiveBayes__uni_bi__alpha0.001,Service Outages and Maintenance,0.8649,0.64,0.7356,100
+NaiveBayes__uni_bi__alpha0.001,Technical Support,0.5738,0.7876,0.6639,711

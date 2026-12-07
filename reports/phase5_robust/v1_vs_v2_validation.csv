@@ -1,0 +1,9 @@
+model,view,tickets,accuracy,macro_f1,top2,top3,realistic_accuracy,auc_correct
+v1 (before),full ticket,2450,0.6878,0.7045,0.8106,0.8812,0.4408,0.782
+v1 (before),subject + first sentence,2450,0.5233,0.4926,0.6922,0.791,,0.719
+v1 (before),first sentence only,2450,0.5029,0.4674,0.6759,0.7824,,0.7036
+v1 (before),subject only,2084,0.4021,0.3533,0.5705,0.6934,,0.6742
+v2 (robust),full ticket,2450,0.691,0.6906,0.8045,0.8633,0.4239,0.9385
+v2 (robust),subject + first sentence,2450,0.6224,0.6143,0.7424,0.822,,0.8311
+v2 (robust),first sentence only,2450,0.5894,0.5784,0.7245,0.802,,0.8265
+v2 (robust),subject only,2084,0.4496,0.404,0.6224,0.7294,,0.7391

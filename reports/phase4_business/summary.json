@@ -1,0 +1,39 @@
+{
+  "n_validation": 2450,
+  "model": "LogReg_balanced__uni_bi__C300",
+  "calibration": "temperature",
+  "overall_accuracy": 0.6877551020408164,
+  "assumptions": {
+    "minutes_per_ticket": 3.0,
+    "hourly_cost": 8.0,
+    "cost_per_wrong_route": 5.0,
+    "operating_cost": 150.0,
+    "manual_cost_per_ticket": 0.4,
+    "break_even_error_A": 0.08,
+    "break_even_error_B": 0.07407407407407407
+  },
+  "reproduction_at_078": {
+    "all": {
+      "tickets": 2450,
+      "auto_routed": 199,
+      "human_review": 2251,
+      "correct_auto": 195,
+      "wrong_auto": 4,
+      "coverage": 0.08122448979591837,
+      "routing_error": 0.020100502512562814,
+      "ci_low": 0.007843654225620098,
+      "ci_high": 0.05053490323004975
+    },
+    "realistic": {
+      "tickets": 1064,
+      "auto_routed": 91,
+      "human_review": 973,
+      "correct_auto": 87,
+      "wrong_auto": 4,
+      "coverage": 0.08552631578947369,
+      "routing_error": 0.04395604395604396,
+      "ci_low": 0.017224087727905874,
+      "ci_high": 0.10763251528174392
+    }
+  }
+}

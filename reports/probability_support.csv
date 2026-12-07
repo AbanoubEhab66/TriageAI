@@ -1,0 +1,6 @@
+model,probability_support,calibration
+Dummy,"predict_proba (class priors, strategy='prior')",baseline: probabilities = class frequencies
+NaiveBayes,predict_proba,"over-confident in practice; check ECE, calibrate"
+LogReg,predict_proba,usually best-calibrated raw model; still check ECE
+LogReg_balanced,predict_proba,"class_weight shifts probabilities toward small classes; check ECE, calibrate"
+LinearSVC,decision_function only,NO predict_proba: must go through CalibratedClassifierCV
