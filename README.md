@@ -1,7 +1,7 @@
 # TriageAI - confidence-aware support ticket classification
 
 Prototype that reads a support ticket (subject + body), predicts one of 10 departments, estimates how reliable the prediction is and decides
-between **AUTO** (route automatically) and **REVIEW** (human review, with the 3 most plausible departments shown). Not a production system and not connected to any ticketing platform.
+between **AUTO** (route automatically) and **REVIEW** (human review, with the 3 most plausible departments shown). 
 
 ## Data
 Customer IT Support - Ticket Dataset (Kaggle, Tobias Bueck / Softoft, CC BY 4.0), English tickets only (16,338). Many tickets are re-worded versions of the same
@@ -54,6 +54,3 @@ python run_final_test.py --confirm-freeze          # ONCE, after everything is f
 pytest
 ```
 
-## Notes shown to users
-* Confidence is a model output, not a guarantee of correctness.
-* The dataset may not represent all real-world support tickets.
