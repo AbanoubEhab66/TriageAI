@@ -23,32 +23,12 @@ from sklearn.metrics import (ConfusionMatrixDisplay, accuracy_score, confusion_m
                              f1_score, precision_recall_fscore_support)
 from sklearn.model_selection import StratifiedGroupKFold, cross_val_score
 
+from triageai.data import get_labels, load_splits
 from triageai.mlflow_utils import RANDOM_STATE, log_experiment, per_class_metrics, setup_mlflow
 from triageai.model import FEATURE_CONFIGS, build_pipeline
 from triageai.preprocessing import EMAIL_RE, URL_RE
 
-REQUIRED_COLS = {"subject", "body", "queue", "group_id"}
 CLF_PARAMS = dict(C=10, class_weight="balanced")
-
-
-def load_splits(data_dir):
-    train_path, val_path = data_dir / "train.csv", data_dir / "val.csv"
-    tr, va = pd.read_csv(train_path), pd.read_csv(val_path)
-    for name, d in (("train.csv", tr), ("val.csv", va)):
-        missing = REQUIRED_COLS - set(d.columns)
-        if missing:
-            raise SystemExit(f"{name} is missing columns {sorted(missing)}. "
-                             "Use the group-aware split files from Phase 1.")
-    shared = set(tr["group_id"]) & set(va["group_id"])
-    if shared:
-        raise SystemExit(f"{len(shared)} duplicate groups appear in BOTH train and val (leakage). "
-                         "Regenerate the split before running experiments.")
-    return tr, va, [train_path, val_path]
-
-
-def get_labels(data_dir, y):
-    f = data_dir / "label_classes.json"
-    return json.loads(f.read_text()) if f.exists() else sorted(y.unique())
 
 
 def cleaning_stats(tr):

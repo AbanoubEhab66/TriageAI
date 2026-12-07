@@ -1,0 +1,56 @@
+[
+ {
+  "title": "Validation example 1",
+  "subject": "Ensuring the Security of Medical Data with Redis",
+  "body": "Could you please share comprehensive documentation on how to safeguard medical data utilizing Redis version 6.2?",
+  "validation_label": "IT Support",
+  "model_prediction": "IT Support",
+  "confidence": 0.524,
+  "status": "REVIEW"
+ },
+ {
+  "title": "Validation example 2",
+  "subject": "",
+  "body": "A security breach in medical data was identified during a routine software update. This might have occurred due to outdated security protocols. So far, critical systems have been patched, and access logs have been reviewed for any anomalies. Immediate action is necessary to prevent further breaches.",
+  "validation_label": "Billing and Payments",
+  "model_prediction": "Billing and Payments",
+  "confidence": 0.407,
+  "status": "REVIEW"
+ },
+ {
+  "title": "Validation example 3",
+  "subject": "Enquiry on Data Analytics Services for Investment Optimization",
+  "body": "Hello Customer Support, I am inquiring about your data analytics services to help optimize investment strategies. Could you provide more details on the tools and techniques you use to analyze data and provide insights that inform investment decisions? Specifically, I am interested in knowing what types of data you analyze, the methods you use to identify trends and patterns, and the types of recommendations you provide to clients. I would appreciate it if you could provide more information on this topic. Thank you for your time.",
+  "validation_label": "General Inquiry",
+  "model_prediction": "General Inquiry",
+  "confidence": 0.747,
+  "status": "AUTO"
+ },
+ {
+  "title": "Validation example 4",
+  "subject": "Detected Variability in Investment Performance Indicators",
+  "body": "Hello Support Team, recently, our data analytics reports have revealed inconsistent investment performance indicators. This could be due to outdated algorithms or incorrect data inputs. We have already refreshed the datasets and rebooted the analytics software, but the issue remains unresolved. These inconsistencies are making it challenging to make informed decisions. After thoroughly checking the data sources and software configurations, the problem persists. We would greatly appreciate your assistance in resolving this issue as soon as possible.",
+  "validation_label": "IT Support",
+  "model_prediction": "Returns and Exchanges",
+  "confidence": 0.227,
+  "status": "REVIEW"
+ },
+ {
+  "title": "Validation example 5",
+  "subject": "",
+  "body": "Customer Support, I am reaching out to inquire about data analytics solutions that optimize investment strategies for financial firms. Could you provide detailed information on the tools and techniques used to analyze market trends and make forecasts? I would also appreciate resources such as case studies that demonstrate the effectiveness of these solutions. Additionally, I would like to understand the implementation process and the support offered to clients. Please let me know a suitable time to schedule a call to discuss further. Thank you for your time.",
+  "validation_label": "Sales and Pre-Sales",
+  "model_prediction": "Sales and Pre-Sales",
+  "confidence": 0.724,
+  "status": "AUTO"
+ },
+ {
+  "title": "Validation example 6",
+  "subject": "",
+  "body": "Facing service disruption with IBM Cloud and QuickBooks Online integration issues.",
+  "validation_label": "Technical Support",
+  "model_prediction": "Service Outages and Maintenance",
+  "confidence": 0.718,
+  "status": "AUTO"
+ }
+]

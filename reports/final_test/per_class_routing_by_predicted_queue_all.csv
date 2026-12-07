@@ -1,0 +1,11 @@
+queue,tickets,auto_routed,auto_errors,coverage,routing_error_rate,error_ci_low,error_ci_high
+Billing and Payments,239,191,0,0.7992,0.0,0.0,0.0197
+Customer Service,390,199,3,0.5103,0.0151,0.0051,0.0434
+General Inquiry,21,17,0,0.8095,0.0,0.0,0.1843
+Human Resources,39,29,1,0.7436,0.0345,0.0061,0.1718
+IT Support,272,148,1,0.5441,0.0068,0.0012,0.0373
+Product Support,454,247,3,0.5441,0.0121,0.0041,0.0351
+Returns and Exchanges,104,70,1,0.6731,0.0143,0.0025,0.0766
+Sales and Pre-Sales,61,34,4,0.5574,0.1176,0.0467,0.2662
+Service Outages and Maintenance,90,58,0,0.6444,0.0,0.0,0.0621
+Technical Support,779,407,8,0.5225,0.0197,0.01,0.0383

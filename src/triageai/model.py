@@ -75,3 +75,28 @@ def load_pipeline(path="artifacts/model.joblib", return_metadata=False):
         warnings.warn(f"Model was saved with scikit-learn {saved} but {sklearn.__version__} "
                       "is installed; predictions may differ or fail.", stacklevel=2)
     return (pipeline, meta) if return_metadata else pipeline
+
+
+# Feature sets and classifier factory used by Phase 3 and Phase 4 (one definition of every candidate).
+FEATURES = {"uni": dict(ngram_range=(1, 1), stop_words="english"),
+            "uni_bi": dict(ngram_range=(1, 2), stop_words="english")}
+
+
+def make_classifier(family, params, random_state=42):
+    """Rebuild an unfitted classifier from the family name and parameters stored in candidates.json."""
+    from sklearn.dummy import DummyClassifier
+    from sklearn.linear_model import LogisticRegression
+    from sklearn.naive_bayes import MultinomialNB
+    from sklearn.svm import LinearSVC
+
+    if family == "Dummy":
+        return DummyClassifier(strategy="prior")
+    if family == "NaiveBayes":
+        return MultinomialNB(**params)
+    if family == "LogReg":
+        return LogisticRegression(max_iter=2000, random_state=random_state, **params)
+    if family == "LogReg_balanced":
+        return LogisticRegression(max_iter=2000, random_state=random_state, class_weight="balanced", **params)
+    if family == "LinearSVC":
+        return LinearSVC(max_iter=5000, random_state=random_state, **params)
+    raise ValueError(f"unknown family: {family}")

@@ -1,0 +1,98 @@
+{
+  "labels": [
+    "Billing and Payments",
+    "Customer Service",
+    "General Inquiry",
+    "Human Resources",
+    "IT Support",
+    "Product Support",
+    "Returns and Exchanges",
+    "Sales and Pre-Sales",
+    "Service Outages and Maintenance",
+    "Technical Support"
+  ],
+  "split_sha256": "9a4a6616c6df",
+  "note": "Uncalibrated pipelines fitted on train only. Calibrate on train with group-aware CV in Phase 4.",
+  "candidates": [
+    {
+      "run": "LogReg_balanced__uni_bi__C30",
+      "role": "alternate (most regularised within 1 CV-std)",
+      "family": "LogReg_balanced",
+      "features": "uni_bi",
+      "params": {
+        "C": 30
+      },
+      "val_macro_f1": 0.7014,
+      "cv_macro_f1_mean": 0.6216,
+      "top2_accuracy": 0.8102,
+      "probability_support": "predict_proba",
+      "calibration_note": "class_weight shifts probabilities toward small classes; check ECE, calibrate",
+      "file": "artifacts/candidates/LogReg_balanced__uni_bi__C30.joblib",
+      "calibrated": false
+    },
+    {
+      "run": "LinearSVC__uni_bi__C3.0",
+      "role": "official (best CV per family)",
+      "family": "LinearSVC",
+      "features": "uni_bi",
+      "params": {
+        "C": 3.0
+      },
+      "val_macro_f1": 0.7129,
+      "cv_macro_f1_mean": 0.633,
+      "top2_accuracy": 0.8024,
+      "probability_support": "decision_function only",
+      "calibration_note": "NO predict_proba: must go through CalibratedClassifierCV",
+      "file": "artifacts/candidates/LinearSVC__uni_bi__C3.0.joblib",
+      "calibrated": false
+    },
+    {
+      "run": "LogReg_balanced__uni_bi__C300",
+      "role": "official (best CV per family)",
+      "family": "LogReg_balanced",
+      "features": "uni_bi",
+      "params": {
+        "C": 300
+      },
+      "val_macro_f1": 0.7045,
+      "cv_macro_f1_mean": 0.6284,
+      "top2_accuracy": 0.8106,
+      "probability_support": "predict_proba",
+      "calibration_note": "class_weight shifts probabilities toward small classes; check ECE, calibrate",
+      "file": "artifacts/candidates/LogReg_balanced__uni_bi__C300.joblib",
+      "calibrated": false
+    },
+    {
+      "run": "LogReg__uni_bi__C100",
+      "role": "official (best CV per family)",
+      "family": "LogReg",
+      "features": "uni_bi",
+      "params": {
+        "C": 100
+      },
+      "val_macro_f1": 0.6836,
+      "cv_macro_f1_mean": 0.6182,
+      "top2_accuracy": 0.8139,
+      "probability_support": "predict_proba",
+      "calibration_note": "usually best-calibrated raw model; still check ECE",
+      "file": "artifacts/candidates/LogReg__uni_bi__C100.joblib",
+      "calibrated": false
+    },
+    {
+      "run": "NaiveBayes__uni_bi__alpha0.001",
+      "role": "official (best CV per family)",
+      "family": "NaiveBayes",
+      "features": "uni_bi",
+      "params": {
+        "alpha": 0.001
+      },
+      "val_macro_f1": 0.6393,
+      "cv_macro_f1_mean": 0.5681,
+      "top2_accuracy": 0.7898,
+      "probability_support": "predict_proba",
+      "calibration_note": "over-confident in practice; check ECE, calibrate",
+      "file": "artifacts/candidates/NaiveBayes__uni_bi__alpha0.001.joblib",
+      "calibrated": false
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+/* App-owned dark palette. Scoped to the injected override so original light CSS remains intact. */
+.stApp{background:radial-gradient(ellipse 52% 30% at 91% 0%,#193a50 0%,transparent 90%),#0d1728!important;color:#e5effb!important}
+[data-testid="stHeader"]{background:transparent!important}
+[data-testid="stSidebar"]{background:linear-gradient(165deg,#071426,#0d2439 68%,#092c32)!important}
+.section-head h2,.detail-title,.empty-result h3{color:#e7f2ff!important}
+.section-head p,.topline,.topline-right,.footer-note,.empty-result p{color:#9cb2ca!important}
+.section-kicker{color:#89b5f3!important}
+.step-pill{background:#103c3b!important;border-color:#206b64!important;color:#75e4c9!important}
+[data-testid="stExpander"],[data-testid="stForm"],.stat-card,.candidate,.empty-result{background:#17263b!important;border-color:#32465f!important;box-shadow:0 8px 28px #00000020!important}
+.form-head strong,.stat-main,.candidate-top,.flow-strip b{color:#e8f2ff!important}
+.form-head small,.stat-foot,.stat-label,.empty-mini{color:#a1b6cd!important}
+.form-badge{color:#accaff!important;border-color:#385576!important}
+.form-icon,.empty-symbol{background:#213d59!important;color:#8cd7f4!important}
+[data-testid="stForm"] label{color:#dceafa!important}
+[data-testid="stTextInput"] input,[data-testid="stTextArea"] textarea{background:#101e30!important;border-color:#3a506b!important;color:#f3f8ff!important}
+[data-testid="stTextInput"] input::placeholder,[data-testid="stTextArea"] textarea::placeholder{color:#8199b3!important}
+.flow-strip{background:#16273c!important;border-color:#30465e!important}
+.flow-arrow{color:#89a6c0!important}
+.result-banner.auto{background:#123b37!important;border-color:#226b5b!important}
+.result-banner.review{background:#46331e!important;border-color:#805c29!important}
+.result-banner.auto h3,.result-banner.auto p{color:#9bead6!important}
+.result-banner.review h3,.result-banner.review p{color:#ffdc9b!important}
+.result-banner-kicker{color:#87d9c5!important}
+.result-banner.review .result-banner-kicker{color:#ffcf82!important}
+.result-status{background:#ffffff16!important;color:#a7eed9!important}
+.result-banner.review .result-status{color:#ffe0a4!important}
+.candidate-top strong{color:#73dacf!important}
+.candidate-track,.stat-bar{background:#304258!important}
+.footer-note{border-color:#32465f!important}
+.footer-note span:first-child{color:#9ebff1!important}
+[data-testid="stRadio"] label,[data-testid="stExpander"] p{color:#e2efff!important}
+[data-testid="stAlert"]{border-radius:12px}

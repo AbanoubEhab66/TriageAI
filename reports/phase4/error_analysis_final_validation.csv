@@ -1,0 +1,3 @@
+view,tickets,errors,errors_inside_overlapping_4,share_pct,top2_accuracy
+all,2450,765,525,68.6,0.8106
+realistic,1064,595,410,68.9,0.6231

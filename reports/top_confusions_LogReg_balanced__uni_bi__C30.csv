@@ -1,0 +1,11 @@
+true_queue,predicted_as,tickets
+Product Support,Technical Support,87
+Technical Support,Product Support,70
+IT Support,Technical Support,66
+Customer Service,Technical Support,58
+Technical Support,IT Support,53
+Technical Support,Customer Service,52
+Product Support,Customer Service,45
+Customer Service,Product Support,41
+Product Support,IT Support,19
+Billing and Payments,Customer Service,18
