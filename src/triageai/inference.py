@@ -1,7 +1,15 @@
 """TicketClassifier: the single prediction entry point for the app and for evaluation.
 
-predict(subject, body) returns the dictionary the Streamlit demo already expects:
-{predicted_department, confidence, routing_status, top_2: [{department, score}, ...], mode, threshold}
+predict(subject, body) returns:
+{
+    predicted_department,
+    confidence,
+    routing_status,
+    top_2: [{department, score}, ...],
+    top_3: [{department, score}, ...],
+    mode,
+    threshold
+}
 """
 import json
 from pathlib import Path
