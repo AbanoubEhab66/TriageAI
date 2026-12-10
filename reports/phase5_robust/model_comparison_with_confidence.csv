@@ -1,0 +1,6 @@
+model,accuracy,macro_f1,top3_accuracy,confidence_auc,coverage_at_5pct_error,coverage_at_2pct_error,train_minutes
+LinearSVC C=1 (chosen),0.691,0.6906,0.8633,0.9385,0.6159,0.5661,1.7893
+Complement Naive Bayes a=0.1,0.6788,0.6714,0.8453,0.9302,0.5894,0.5433,0.7134
+"SGD modified Huber, balanced",0.6878,0.6795,0.8649,0.9382,0.6094,0.5596,0.9758
+"Ridge classifier, balanced",0.6886,0.6918,0.8608,0.9347,0.6061,0.5661,1.8246
+"Logistic Regression, balanced, C=30",0.6739,0.6777,0.882,0.9332,0.5894,0.5429,3.189

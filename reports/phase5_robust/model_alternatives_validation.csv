@@ -1,0 +1,10 @@
+model,accuracy_full,macro_f1_full,accuracy_subject_first_sentence
+LinearSVC C=1 (chosen),0.691,0.6906,0.6224
+LinearSVC C=0.5,0.691,0.6901,0.6196
+LinearSVC C=3,0.6841,0.6892,0.6216
+Logistic Regression C=30,0.6788,0.6779,0.6151
+SGD (modified Huber),0.6878,0.6795,0.6143
+Ridge classifier,0.6886,0.6918,0.6118
+Complement Naive Bayes a=0.1,0.6788,0.6714,0.591
+Complement Naive Bayes a=0.3,0.6596,0.6517,0.5939
+SVC + Naive Bayes ensemble,0.6861,0.6828,0.6237
